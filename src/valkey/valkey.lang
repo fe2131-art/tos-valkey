@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Valkey TOS 7 Docker application.
+# File name MUST be: valkey.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Valkey"
+auth = "__PUBLISHER__"
+descript = "Valkey 是 TerraMaster NAS 上的高性能内存键值数据存储，适用于缓存和其他实时工作负载，并与 Redis 客户端兼容。基于官方 Valkey 容器镜像打包（BSD-3-Clause），单个容器；快照保存在 TOS 数据文件夹中，请随 NAS 的其他数据一起备份。它没有网页界面：应用程序通过 Valkey 或 Redis 客户端连接。默认不设密码且协议未加密，因此任何能访问该端口的人都可以读取和修改全部数据：请仅在可信局域网中使用，切勿暴露到互联网。"
+
+[zh-hk]
+name = "Valkey"
+auth = "__PUBLISHER__"
+descript = "Valkey 是 TerraMaster NAS 上的高效能記憶體鍵值資料儲存，適用於快取和其他即時工作負載，並與 Redis 用戶端相容。基於官方 Valkey 容器映像打包（BSD-3-Clause），單個容器；快照保存在 TOS 資料資料夾中，請隨 NAS 的其他資料一起備份。它沒有網頁介面：應用程式透過 Valkey 或 Redis 用戶端連接。預設不設密碼且協定未加密，因此任何能存取該連接埠的人都可以讀取和修改全部資料：請僅在可信區域網路中使用，切勿暴露到網際網路。"
+
+[en-us]
+name = "Valkey"
+auth = "__PUBLISHER__"
+descript = "Valkey is a high-performance in-memory key/value data store for your TerraMaster NAS, for caching and other realtime workloads, compatible with Redis clients. Packaged from the official Valkey container image (BSD-3-Clause), a single container; snapshots are stored in the TOS data folder, so back it up with the rest of your NAS data. There is no web interface: applications connect with a Valkey or Redis client. No password is set by default and the protocol is unencrypted, so anyone who can reach the port can read and change all data: use it only on a trusted LAN and never expose it to the internet."
+
+[ko-kr]
+name = "Valkey"
+auth = "__PUBLISHER__"
+descript = "Valkey는 TerraMaster NAS에서 사용하는 고성능 인메모리 키/값 데이터 스토어로, 캐싱 및 기타 실시간 워크로드에 적합하며 Redis 클라이언트와 호환됩니다. 공식 Valkey 컨테이너 이미지(BSD-3-Clause)로 패키징된 단일 컨테이너이며, 스냅샷은 TOS 데이터 폴더에 저장되므로 NAS의 다른 데이터와 함께 백업하십시오. 웹 인터페이스는 없습니다. 애플리케이션은 Valkey 또는 Redis 클라이언트로 연결합니다. 기본적으로 비밀번호가 설정되어 있지 않고 프로토콜이 암호화되지 않으므로, 포트에 접근할 수 있는 누구나 모든 데이터를 읽고 변경할 수 있습니다. 신뢰할 수 있는 LAN에서만 사용하고 인터넷에 노출하지 마십시오."
+
+[ja-jp]
+name = "Valkey"
+auth = "__PUBLISHER__"
+descript = "Valkey は TerraMaster NAS 上の高性能なインメモリ・キーバリューデータストアで、キャッシュやその他のリアルタイムワークロードに適し、Redis クライアントと互換性があります。公式 Valkey コンテナイメージ（BSD-3-Clause）でパッケージングした単一コンテナで、スナップショットは TOS データフォルダに保存されるため、NAS の他のデータと一緒にバックアップしてください。Web インターフェースはありません。アプリケーションは Valkey または Redis クライアントで接続します。既定ではパスワードは設定されておらず、プロトコルは暗号化されないため、ポートに到達できる人は誰でも全データを読み取り・変更できます。信頼できる LAN 内でのみ使用し、インターネットに公開しないでください。"
+
+[de-de]
+name = "Valkey"
+auth = "__PUBLISHER__"
+descript = "Valkey ist ein leistungsstarker In-Memory-Key/Value-Datenspeicher für Ihr TerraMaster NAS, für Caching und andere Echtzeit-Workloads, kompatibel mit Redis-Clients. Gepackt aus dem offiziellen Valkey-Container-Image (BSD-3-Clause), ein einzelner Container; Snapshots liegen im TOS-Datenordner, sichern Sie ihn mit den übrigen NAS-Daten. Es gibt keine Weboberfläche: Anwendungen verbinden sich mit einem Valkey- oder Redis-Client. Standardmäßig ist kein Passwort gesetzt und das Protokoll ist unverschlüsselt, sodass jeder, der den Port erreicht, alle Daten lesen und ändern kann: Nutzen Sie ihn nur in einem vertrauenswürdigen LAN und geben Sie ihn niemals ins Internet frei."
+
+[fr-fr]
+name = "Valkey"
+auth = "__PUBLISHER__"
+descript = "Valkey est un magasin de données clé/valeur en mémoire haute performance pour votre NAS TerraMaster, pour la mise en cache et d'autres charges temps réel, compatible avec les clients Redis. Package créé à partir de l'image de conteneur officielle Valkey (BSD-3-Clause), un seul conteneur ; les instantanés sont stockés dans le dossier de données TOS, sauvegardez-le avec le reste de vos données NAS. Il n'y a pas d'interface Web : les applications se connectent avec un client Valkey ou Redis. Aucun mot de passe n'est défini par défaut et le protocole n'est pas chiffré, donc toute personne pouvant atteindre le port peut lire et modifier toutes les données : utilisez-le uniquement sur un réseau local de confiance et ne l'exposez jamais à Internet."
+
+[it-it]
+name = "Valkey"
+auth = "__PUBLISHER__"
+descript = "Valkey è un archivio dati chiave/valore in memoria ad alte prestazioni per il tuo NAS TerraMaster, per la cache e altri carichi in tempo reale, compatibile con i client Redis. Pacchetto basato sull'immagine container ufficiale di Valkey (BSD-3-Clause), un singolo container; le istantanee sono archiviate nella cartella dati TOS, quindi eseguine il backup con il resto dei dati del NAS. Non c'è un'interfaccia Web: le applicazioni si collegano con un client Valkey o Redis. Per impostazione predefinita non è impostata alcuna password e il protocollo non è cifrato, quindi chiunque possa raggiungere la porta può leggere e modificare tutti i dati: usalo solo su una LAN fidata e non esporlo mai a Internet."
+
+[es-es]
+name = "Valkey"
+auth = "__PUBLISHER__"
+descript = "Valkey es un almacén de datos clave/valor en memoria de alto rendimiento para tu NAS TerraMaster, para caché y otras cargas en tiempo real, compatible con clientes Redis. Empaquetado desde la imagen de contenedor oficial de Valkey (BSD-3-Clause), un solo contenedor; las instantáneas se guardan en la carpeta de datos de TOS, así que haz copia de seguridad junto con el resto de tus datos del NAS. No hay interfaz web: las aplicaciones se conectan con un cliente Valkey o Redis. Por defecto no hay contraseña y el protocolo no está cifrado, así que cualquiera que pueda llegar al puerto puede leer y cambiar todos los datos: úsalo solo en una LAN de confianza y nunca lo expongas a Internet."
+
+[hu-hu]
+name = "Valkey"
+auth = "__PUBLISHER__"
+descript = "A Valkey nagy teljesítményű, memóriában működő kulcs/érték adattár a TerraMaster NAS-hoz, gyorsítótárazáshoz és más valós idejű feladatokhoz, Redis-kliensekkel kompatibilis. A hivatalos Valkey konténerkép (BSD-3-Clause) alapján csomagolva, egyetlen konténer; a pillanatképek a TOS adatmappájában tárolódnak, készítsen róluk biztonsági másolatot a NAS többi adatával együtt. Nincs webes felület: az alkalmazások Valkey- vagy Redis-klienssel csatlakoznak. Alapértelmezés szerint nincs jelszó beállítva, és a protokoll titkosítatlan, így aki eléri a portot, az minden adatot olvashat és módosíthat: csak megbízható LAN-on használja, és soha ne tegye ki az internetnek."
+
+[pl-pl]
+name = "Valkey"
+auth = "__PUBLISHER__"
+descript = "Valkey to wydajny magazyn danych klucz/wartość w pamięci dla Twojego NAS TerraMaster, do buforowania i innych obciążeń czasu rzeczywistego, zgodny z klientami Redis. Spakowano na podstawie oficjalnego obrazu kontenera Valkey (BSD-3-Clause), jeden kontener; migawki są przechowywane w folderze danych TOS, więc twórz ich kopię zapasową wraz z resztą danych NAS. Nie ma interfejsu internetowego: aplikacje łączą się za pomocą klienta Valkey lub Redis. Domyślnie nie ustawiono hasła, a protokół jest nieszyfrowany, więc każdy, kto może dotrzeć do portu, może odczytywać i zmieniać wszystkie dane: używaj go tylko w zaufanej sieci LAN i nigdy nie wystawiaj go do Internetu."
+
+[tr-tr]
+name = "Valkey"
+auth = "__PUBLISHER__"
+descript = "Valkey, TerraMaster NAS'ınız için önbelleğe alma ve diğer gerçek zamanlı iş yüklerine yönelik, Redis istemcileriyle uyumlu, yüksek performanslı bellek içi anahtar/değer veri deposudur. Resmi Valkey kapsayıcı görüntüsünden (BSD-3-Clause) paketlenmiştir, tek kapsayıcı; anlık görüntüler TOS veri klasöründe saklanır, bu yüzden NAS verilerinizin geri kalanıyla birlikte yedekleyin. Web arayüzü yoktur: uygulamalar bir Valkey veya Redis istemcisiyle bağlanır. Varsayılan olarak parola ayarlı değildir ve protokol şifresizdir, bu nedenle porta erişebilen herkes tüm verileri okuyup değiştirebilir: yalnızca güvenilir bir LAN'da kullanın ve asla internete açmayın."
+
+[ru-ru]
+name = "Valkey"
+auth = "__PUBLISHER__"
+descript = "Valkey — высокопроизводительное хранилище данных «ключ/значение» в памяти для вашего NAS TerraMaster, для кэширования и других нагрузок реального времени, совместимое с клиентами Redis. Пакет собран из официального образа контейнера Valkey (BSD-3-Clause), один контейнер; снимки хранятся в папке данных TOS, поэтому делайте их резервную копию вместе с остальными данными NAS. Веб-интерфейса нет: приложения подключаются клиентом Valkey или Redis. По умолчанию пароль не установлен, а протокол не зашифрован, поэтому любой, кто может достичь порта, может читать и изменять все данные: используйте только в доверенной локальной сети и никогда не открывайте доступ из Интернета."
+
+[pt-pt]
+name = "Valkey"
+auth = "__PUBLISHER__"
+descript = "O Valkey é um armazenamento de dados chave/valor em memória de alto desempenho para o seu NAS TerraMaster, para cache e outras cargas em tempo real, compatível com clientes Redis. Empacotado a partir da imagem de contentor oficial do Valkey (BSD-3-Clause), um único contentor; os instantâneos são guardados na pasta de dados TOS, por isso faça cópia de segurança juntamente com o resto dos dados do NAS. Não existe interface Web: as aplicações ligam-se com um cliente Valkey ou Redis. Por predefinição não está definida nenhuma palavra-passe e o protocolo não é cifrado, pelo que qualquer pessoa que consiga alcançar a porta pode ler e alterar todos os dados: use-o apenas numa LAN de confiança e nunca o exponha à Internet."
+
+[cs-cz]
+name = "Valkey"
+auth = "__PUBLISHER__"
+descript = "Valkey je vysoce výkonné úložiště dat klíč/hodnota v paměti pro váš NAS TerraMaster, pro ukládání do mezipaměti a další úlohy v reálném čase, kompatibilní s klienty Redis. Zabalené z oficiálního kontejnerového obrazu Valkey (BSD-3-Clause), jediný kontejner; snímky jsou uloženy ve složce dat TOS, zálohujte ji tedy spolu se zbytkem dat NAS. Webové rozhraní neexistuje: aplikace se připojují klientem Valkey nebo Redis. Ve výchozím nastavení není nastaveno žádné heslo a protokol není šifrovaný, takže kdokoli, kdo dosáhne na port, může číst a měnit všechna data: používejte jej pouze v důvěryhodné síti LAN a nikdy jej nevystavujte internetu."
+
+[da-dk]
+name = "Valkey"
+auth = "__PUBLISHER__"
+descript = "Valkey er et højtydende in-memory nøgle/værdi-datalager til din TerraMaster NAS, til caching og andre realtime-arbejdsbelastninger, kompatibelt med Redis-klienter. Pakket fra det officielle Valkey-containerimage (BSD-3-Clause), én container; snapshots gemmes i TOS-datamappen, så sikkerhedskopiér den sammen med resten af dine NAS-data. Der er ingen webgrænseflade: applikationer forbinder med en Valkey- eller Redis-klient. Der er som standard ikke sat nogen adgangskode, og protokollen er ukrypteret, så enhver, der kan nå porten, kan læse og ændre alle data: brug den kun på et betroet LAN, og eksponér den aldrig mod internettet."
+
+[nl-nl]
+name = "Valkey"
+auth = "__PUBLISHER__"
+descript = "Valkey is een krachtige in-memory sleutel/waarde-datastore voor je TerraMaster NAS, voor caching en andere realtime workloads, compatibel met Redis-clients. Verpakt vanuit de officiële Valkey-containerimage (BSD-3-Clause), één container; snapshots worden opgeslagen in de TOS-datamap, maak er dus een back-up van samen met de rest van je NAS-gegevens. Er is geen webinterface: applicaties verbinden met een Valkey- of Redis-client. Standaard is er geen wachtwoord ingesteld en het protocol is onversleuteld, dus iedereen die de poort kan bereiken, kan alle gegevens lezen en wijzigen: gebruik het alleen op een vertrouwd LAN en stel het nooit bloot aan internet."
+
+[nb-no]
+name = "Valkey"
+auth = "__PUBLISHER__"
+descript = "Valkey er et høyytende in-memory nøkkel/verdi-datalager for din TerraMaster NAS, for hurtigbufring og andre sanntidsarbeidsbelastninger, kompatibelt med Redis-klienter. Pakket fra det offisielle Valkey-beholderbildet (BSD-3-Clause), én beholder; øyeblikksbilder lagres i TOS-datamappen, så sikkerhetskopier den sammen med resten av NAS-dataene dine. Det finnes ingen webgrensesnitt: applikasjoner kobler til med en Valkey- eller Redis-klient. Som standard er det ikke satt noe passord, og protokollen er ukryptert, så alle som kan nå porten, kan lese og endre alle data: bruk den kun på et pålitelig LAN, og eksponer den aldri mot internett."
+
+[sv-se]
+name = "Valkey"
+auth = "__PUBLISHER__"
+descript = "Valkey är en högpresterande nyckel/värde-databas i minnet för din TerraMaster NAS, för cachelagring och andra realtidsbelastningar, kompatibel med Redis-klienter. Paketerad från den officiella Valkey-containeravbildningen (BSD-3-Clause), en enda container; ögonblicksbilder lagras i TOS-datamappen, så säkerhetskopiera den tillsammans med resten av dina NAS-data. Det finns inget webbgränssnitt: program ansluter med en Valkey- eller Redis-klient. Som standard är inget lösenord satt och protokollet är okrypterat, så alla som kan nå porten kan läsa och ändra alla data: använd den endast på ett betrott LAN och exponera den aldrig mot internet."
+
+[el-gr]
+name = "Valkey"
+auth = "__PUBLISHER__"
+descript = "Το Valkey είναι ένα αποθηκευτικό χώρο δεδομένων κλειδιού/τιμής στη μνήμη υψηλής απόδοσης για το TerraMaster NAS σας, για προσωρινή αποθήκευση και άλλα φορτία πραγματικού χρόνου, συμβατό με πελάτες Redis. Συσκευασμένο από την επίσημη εικόνα κοντέινερ Valkey (BSD-3-Clause), ένα μόνο κοντέινερ· τα στιγμιότυπα αποθηκεύονται στον φάκελο δεδομένων TOS, οπότε δημιουργήστε αντίγραφο ασφαλείας μαζί με τα υπόλοιπα δεδομένα του NAS σας. Δεν υπάρχει διεπαφή ιστού: οι εφαρμογές συνδέονται με πελάτη Valkey ή Redis. Από προεπιλογή δεν έχει οριστεί κωδικός πρόσβασης και το πρωτόκολλο δεν είναι κρυπτογραφημένο, οπότε όποιος μπορεί να φτάσει στη θύρα μπορεί να διαβάσει και να αλλάξει όλα τα δεδομένα: χρησιμοποιήστε το μόνο σε αξιόπιστο LAN και μην το εκθέτετε ποτέ στο διαδίκτυο."
+
+[ro-ro]
+name = "Valkey"
+auth = "__PUBLISHER__"
+descript = "Valkey este un depozit de date cheie/valoare în memorie, de înaltă performanță, pentru NAS-ul dvs. TerraMaster, pentru cache și alte sarcini în timp real, compatibil cu clienții Redis. Ambalat din imaginea oficială de container Valkey (BSD-3-Clause), un singur container; instantaneele sunt stocate în folderul de date TOS, așa că faceți o copie de rezervă împreună cu restul datelor NAS. Nu există interfață web: aplicațiile se conectează cu un client Valkey sau Redis. În mod implicit nu este setată nicio parolă, iar protocolul este necriptat, așa că oricine poate ajunge la port poate citi și modifica toate datele: folosiți-l doar într-o rețea LAN de încredere și nu îl expuneți niciodată la internet."
+
+[th-th]
+name = "Valkey"
+auth = "__PUBLISHER__"
+descript = "Valkey คือที่เก็บข้อมูลแบบคีย์/ค่าในหน่วยความจำประสิทธิภาพสูงสำหรับ TerraMaster NAS ของคุณ สำหรับการแคชและงานแบบเรียลไทม์อื่นๆ เข้ากันได้กับไคลเอนต์ Redis แพ็กเกจจากอิมเมจคอนเทนเนอร์ Valkey อย่างเป็นทางการ (BSD-3-Clause) คอนเทนเนอร์เดียว สแนปช็อตจะถูกเก็บไว้ในโฟลเดอร์ข้อมูล TOS ดังนั้นโปรดสำรองข้อมูลพร้อมกับข้อมูล NAS ส่วนที่เหลือ ไม่มีเว็บอินเทอร์เฟซ แอปพลิเคชันจะเชื่อมต่อด้วยไคลเอนต์ Valkey หรือ Redis โดยค่าเริ่มต้นไม่มีการตั้งรหัสผ่านและโปรโตคอลไม่ได้เข้ารหัส ดังนั้นใครก็ตามที่เข้าถึงพอร์ตได้สามารถอ่านและเปลี่ยนแปลงข้อมูลทั้งหมดได้ ใช้เฉพาะบน LAN ที่เชื่อถือได้เท่านั้น และอย่าเปิดเผยสู่อินเทอร์เน็ตเด็ดขาด"
+
+[vi-vn]
+name = "Valkey"
+auth = "__PUBLISHER__"
+descript = "Valkey là kho dữ liệu khóa/giá trị trong bộ nhớ hiệu năng cao cho NAS TerraMaster của bạn, dùng cho bộ nhớ đệm và các khối lượng công việc thời gian thực khác, tương thích với máy khách Redis. Được đóng gói từ hình ảnh container Valkey chính thức (BSD-3-Clause), một container duy nhất; ảnh chụp nhanh được lưu trong thư mục dữ liệu TOS, vì vậy hãy sao lưu cùng với phần còn lại của dữ liệu NAS. Không có giao diện web: ứng dụng kết nối bằng máy khách Valkey hoặc Redis. Theo mặc định không có mật khẩu và giao thức không được mã hóa, vì vậy bất kỳ ai có thể truy cập cổng đều có thể đọc và thay đổi mọi dữ liệu: chỉ sử dụng trên LAN đáng tin cậy và không bao giờ mở ra Internet."
+
+[id-id]
+name = "Valkey"
+auth = "__PUBLISHER__"
+descript = "Valkey adalah penyimpanan data kunci/nilai dalam memori berkinerja tinggi untuk NAS TerraMaster Anda, untuk caching dan beban kerja realtime lainnya, kompatibel dengan klien Redis. Dikemas dari image kontainer Valkey resmi (BSD-3-Clause), satu kontainer; snapshot disimpan di folder data TOS, jadi cadangkan bersama data NAS Anda lainnya. Tidak ada antarmuka web: aplikasi terhubung dengan klien Valkey atau Redis. Secara default tidak ada kata sandi yang diatur dan protokolnya tidak terenkripsi, jadi siapa pun yang dapat menjangkau port dapat membaca dan mengubah semua data: gunakan hanya di LAN tepercaya dan jangan pernah mengeksposnya ke internet."
+
+[ar-sa]
+name = "Valkey"
+auth = "__PUBLISHER__"
+descript = "Valkey هو مخزن بيانات مفتاح/قيمة في الذاكرة عالي الأداء لجهاز TerraMaster NAS الخاص بك، للتخزين المؤقت وأعباء العمل الأخرى في الوقت الفعلي، ومتوافق مع عملاء Redis. مُعبأ من صورة حاوية Valkey الرسمية (BSD-3-Clause)، حاوية واحدة؛ تُحفظ اللقطات في مجلد بيانات TOS، لذا انسخه احتياطيًا مع بقية بيانات NAS. لا توجد واجهة ويب: تتصل التطبيقات بعميل Valkey أو Redis. افتراضيًا لا توجد كلمة مرور والبروتوكول غير مشفر، لذا يمكن لأي شخص يصل إلى المنفذ قراءة جميع البيانات وتغييرها: استخدمه فقط على شبكة LAN موثوقة ولا تعرضه أبدًا للإنترنت."
+
+[he-il]
+name = "Valkey"
+auth = "__PUBLISHER__"
+descript = "Valkey הוא מאגר נתוני מפתח/ערך בזיכרון בעל ביצועים גבוהים עבור ה-TerraMaster NAS שלך, למטמון ולעומסי זמן אמת אחרים, תואם ללקוחות Redis. נארז מתמונת המכולה הרשמית של Valkey (BSD-3-Clause), מכולה אחת; תמונות מצב נשמרות בתיקיית הנתונים של TOS, לכן גבה אותה עם שאר נתוני ה-NAS שלך. אין ממשק אינטרנט: יישומים מתחברים עם לקוח Valkey או Redis. כברירת מחדל לא מוגדרת סיסמה והפרוטוקול אינו מוצפן, כך שכל מי שיכול להגיע לפורט יכול לקרוא ולשנות את כל הנתונים: השתמש בו רק ב-LAN מהימן ולעולם אל תחשוף אותו לאינטרנט."

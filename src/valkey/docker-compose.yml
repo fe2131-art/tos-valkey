@@ -1,0 +1,55 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    image: valkey/valkey:9.2.1
+    container_name: __APP_ID__
+    restart: unless-stopped
+    volumes:
+      # Valkey's working directory in the official image
+      # (WorkingDir /data in the image config): RDB snapshots
+      # (dump.rdb, written at upstream's default save points)
+      # live here. Mounting the TOS data folder keeps the
+      # snapshots across restarts and upgrades. An empty data
+      # folder is safe: the server starts empty and creates
+      # dump.rdb on its first snapshot. Back this folder up
+      # with the rest of the NAS data.
+      - /Volume1/DockerAppData/__APP_ID__/data:/data
+    # RESP protocol only (Valkey has no web interface; Valkey
+    # and Redis clients connect to 6379 inside the container).
+    # No other port is published (the single-port policy, same
+    # as the other apps).
+    ports:
+      - "18146:6379"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    # No user: field — the image declares no User and starts as
+    # root by design; its entrypoint chowns the data folder and
+    # drops privileges to the image's own valkey user before
+    # exec'ing the server, so the package leaves the image's
+    # own user handling alone.
+    # No entrypoint/command override — the image's own
+    # Entrypoint (tini -- docker-entrypoint.sh) + Cmd
+    # (valkey-server, no config file) boot the server as-is,
+    # with upstream's compiled defaults (bind * -::*,
+    # default RDB save points, appendonly off). No password
+    # or other credential is packaged: authentication is off
+    # by default and the protocol is unencrypted, so anyone
+    # who can reach the port can read and change all data —
+    # trusted LAN only, never expose it to the internet
+    # (see the .lang, disclosed in all 26 languages).
+    healthcheck:
+      # No built-in HEALTHCHECK in the image config. The probe
+      # uses the image's own valkey-cli: PING answers PONG and
+      # exits 0 while the server accepts commands, and exits
+      # non-zero when it cannot connect (both verified live).
+      test: ["CMD", "valkey-cli", "-h", "127.0.0.1", "-p", "6379", "ping"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+x-app-meta:
+  web:
+    port: 18146
+    protocol: http
