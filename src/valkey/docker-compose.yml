@@ -4,16 +4,18 @@ services:
   __APP_ID__:
     image: valkey/valkey:9.2.1
     container_name: __APP_ID__
+    # Non-root (V1 remediation 2026-12-14): runs as 1000:1000.
+    user: "1000:1000"
     restart: unless-stopped
+    # Valkey's working directory in the official image
+    # (WorkingDir /data in the image config): RDB snapshots
+    # (dump.rdb, written at upstream's default save points)
+    # live here. Mounting the TOS data folder keeps the
+    # snapshots across restarts and upgrades. An empty data
+    # folder is safe: the server starts empty and creates
+    # dump.rdb on its first snapshot. Back this folder up
+    # with the rest of the NAS data.
     volumes:
-      # Valkey's working directory in the official image
-      # (WorkingDir /data in the image config): RDB snapshots
-      # (dump.rdb, written at upstream's default save points)
-      # live here. Mounting the TOS data folder keeps the
-      # snapshots across restarts and upgrades. An empty data
-      # folder is safe: the server starts empty and creates
-      # dump.rdb on its first snapshot. Back this folder up
-      # with the rest of the NAS data.
       - /Volume1/DockerAppData/__APP_ID__/data:/data
     # RESP protocol only (Valkey has no web interface; Valkey
     # and Redis clients connect to 6379 inside the container).
@@ -23,7 +25,7 @@ services:
       - "18146:6379"
     environment:
       - TZ=${TZ:-Asia/Shanghai}
-    # No user: field — the image declares no User and starts as
+    # V1 remediation 2026-12-14: user: now set explicitly in this file (previously no user field) — the image declares no User and starts as
     # root by design; its entrypoint chowns the data folder and
     # drops privileges to the image's own valkey user before
     # exec'ing the server, so the package leaves the image's
